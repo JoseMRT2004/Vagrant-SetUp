@@ -1,9 +1,5 @@
 # Vagrant + KVM/Libvirt para Linux Mint
 
-**Versión:** 1.0  
-**Sistema:** Linux Mint 22.2 (Zara) - Kernel 6.14.0-37-generic  
-**Autor:** [github.com/JoseMRT2004](https://github.com/JoseMRT2004/)
-
 ## Índice
 
 1. [Descripción general](#descripción-general)
